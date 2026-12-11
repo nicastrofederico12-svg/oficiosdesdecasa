@@ -25,7 +25,7 @@ Algunos oficios implican riesgos (por ejemplo, el uso de soda cáustica en jabon
 
 ## Privacidad
 
-Este sitio no pide registrarte ni recoge datos personales mediante formularios. Al hacer clic en un enlace de afiliado, la plataforma de destino puede usar cookies para registrar la compra; consulta su política de privacidad.
+Este sitio no pide registrarte ni recoge datos personales mediante formularios. Usamos Cloudflare Web Analytics para contar visitas de forma agregada, sin cookies y sin identificar a personas. Al hacer clic en un enlace de afiliado, la plataforma de destino puede usar cookies para registrar la compra; consulta su política de privacidad.
 
 ## Contacto
 

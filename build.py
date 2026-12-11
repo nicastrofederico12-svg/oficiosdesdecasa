@@ -55,6 +55,7 @@ def page(title, description, body, path, extra_head=""):
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website">
+<meta name="p:domain_verify" content="7193c24eaeff5d79d48d88c0fb3798be"/>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 {extra_head}
